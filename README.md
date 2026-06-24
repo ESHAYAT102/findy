@@ -32,3 +32,17 @@ go build -o findy .
 ```bash
 curl -fsSL https://raw.githubusercontent.com/ESHAYAT102/findy/main/scripts/install.sh | sh
 ```
+
+```powershell
+irm https://raw.githubusercontent.com/ESHAYAT102/findy/main/scripts/install.ps1 | iex
+```
+
+## Uninstall
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/ESHAYAT102/findy/main/scripts/uninstall.sh | sh
+```
+
+```powershell
+irm https://raw.githubusercontent.com/ESHAYAT102/findy/main/scripts/uninstall.ps1 | iex
+```
