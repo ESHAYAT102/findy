@@ -45,14 +45,12 @@ YouTube|https://www.youtube.com/@{username}
 # Video / audio
 Bandcamp|https://{username}.bandcamp.com
 Dailymotion|https://www.dailymotion.com/{username}
-Kick|https://kick.com/{username}
 Mixcloud|https://www.mixcloud.com/{username}/
 SoundCloud|https://soundcloud.com/{username}
 Twitch|https://www.twitch.tv/{username}
 Vimeo|https://vimeo.com/{username}
 
 # Creative
-ArtStation|https://www.artstation.com/{username}
 Behance|https://www.behance.net/{username}
 DeviantArt|https://www.deviantart.com/{username}
 Dribbble|https://dribbble.com/{username}
