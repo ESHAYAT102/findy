@@ -59,12 +59,10 @@ type model struct {
 }
 
 func main() {
-	flag.Usage = func() {
-		fmt.Fprintln(flag.CommandLine.Output(), "Usage: findy [username]")
-	}
+	flag.Usage = func() { printUsage(flag.CommandLine.Output()) }
 	flag.Parse()
 	if flag.NArg() != 1 {
-		flag.Usage()
+		printUsage(os.Stderr)
 		os.Exit(2)
 	}
 
@@ -87,6 +85,22 @@ func main() {
 	}
 
 	printResults(results)
+}
+
+func printUsage(w io.Writer) {
+	fmt.Fprintln(w, "findy - search public profile URLs for a username")
+	fmt.Fprintln(w)
+	fmt.Fprintln(w, "Usage:")
+	fmt.Fprintln(w, "  findy [username]")
+	fmt.Fprintln(w)
+	fmt.Fprintln(w, "Flags:")
+	fmt.Fprintln(w, "  -h, --help   show this help")
+	fmt.Fprintln(w)
+	fmt.Fprintln(w, "Example:")
+	fmt.Fprintln(w, "  findy eshayat")
+	fmt.Fprintln(w)
+	fmt.Fprintln(w, "Output:")
+	fmt.Fprintln(w, "  Instagram: https://www.instagram.com/eshayat")
 }
 
 func run(ctx context.Context, username string) ([]Result, error) {
