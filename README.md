@@ -2,6 +2,15 @@
 
 `findy` checks a curated list of public profile URLs for a username and prints the ones that exist.
 
+## Before you start
+
+- **A match is not proof of identity.** Different people use the same username on
+  different sites. Do not treat a list of results as one person's accounts.
+- Look up your own usernames, or those of people who have agreed to it. Do not use
+  results to track, contact, or expose anyone.
+- Each lookup sends the username to every site on the list. Avoid saving results
+  you do not need.
+
 ## Usage
 
 ```bash
